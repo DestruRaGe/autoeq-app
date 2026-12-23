@@ -1,0 +1,12 @@
+# eqMac — Advanced Equalizer (10 bands)
+# AutoEQ Correction hisense posle korekcije — enter these gains on the sliders by hand:
+   32 Hz    +3.0 dB
+   64 Hz    -2.4 dB
+  125 Hz    +3.0 dB
+  250 Hz    -1.8 dB
+  500 Hz    -8.7 dB
+   1 kHz    -3.2 dB
+   2 kHz    -3.9 dB
+   4 kHz    +1.8 dB
+   8 kHz   -10.0 dB
+  16 kHz    +3.0 dB

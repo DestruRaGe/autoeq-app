@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python -c \"import sounddevice, sys, cffi; print\\(sys.version\\); print\\('sd', sounddevice.__version__\\); print\\('pa', sounddevice.get_portaudio_version\\(\\)\\); print\\('cffi', cffi.__version__\\)\")",
+      "Bash(.venv/bin/python -c ' *)",
+      "Bash(timeout 180 .venv/bin/python /private/tmp/claude-501/-Users-steva-Downloads-autoeq-auto-eq/904e486e-9b45-4299-9ff1-599de0aad454/scratchpad/repro.py 10 1.0)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(.venv/bin/python -c \"import sounddevice,os;print\\(os.path.dirname\\(sounddevice.__file__\\) or sounddevice.__file__\\)\")",
+      "Bash(.venv/bin/python /private/tmp/claude-501/-Users-steva-Downloads-autoeq-auto-eq/904e486e-9b45-4299-9ff1-599de0aad454/scratchpad/repro_gui.py 10 1200)",
+      "Bash(sample 3212 2 -f /private/tmp/claude-501/-Users-steva-Downloads-autoeq-auto-eq/904e486e-9b45-4299-9ff1-599de0aad454/scratchpad/sample.txt)",
+      "Bash(kill -9 3212)",
+      "Bash([ -s $S/gui2.log ])",
+      "Bash(pkill -9 -f repro_gui.py)",
+      "Bash(.venv/bin/python /private/tmp/claude-501/-Users-steva-Downloads-autoeq-auto-eq/904e486e-9b45-4299-9ff1-599de0aad454/scratchpad/tk_after.py plain)",
+      "Bash(.venv/bin/python -m py_compile auto_eq/gui/ui_thread.py auto_eq/gui/tab_target.py auto_eq/gui/recorder_widget.py auto_eq/audio_capture.py)"
+    ]
+  }
+}

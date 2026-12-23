@@ -1,0 +1,12 @@
+# eqMac — Advanced Equalizer (10 bands)
+# AutoEQ Diplomski — enter these gains on the sliders by hand:
+   32 Hz   -12.0 dB
+   64 Hz    -9.9 dB
+  125 Hz   -12.0 dB
+  250 Hz   -12.0 dB
+  500 Hz   -12.0 dB
+   1 kHz    -6.4 dB
+   2 kHz    -9.5 dB
+   4 kHz    -7.9 dB
+   8 kHz   -12.0 dB
+  16 kHz    -5.3 dB

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- svetla tema; tamna je u values-night -->
+    <color name="bg">#F3F6FA</color>
+    <color name="accent">#0B9488</color>
+</resources>

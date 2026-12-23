@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py -3 -c ' *)",
+      "WebSearch",
+      "Bash(mkdir -p \"C:/Users/stefa/Downloads/diplomski_rad\")",
+      "Read(//c/Users/stefa/Downloads/**)",
+      "Bash(node build_thesis.js)",
+      "Bash(find \"C:/Users/stefa/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin\" -maxdepth 6 -iname \"node_modules\" -type d 2>/dev/null)",
+      "Bash(where node *)",
+      "Bash(npm root *)",
+      "Bash(npm install *)",
+      "Bash(python \"C:/Users/stefa/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/c889491d-854f-409b-add6-b57038992b91/2def1c59-e029-41ef-92d6-5c714e100afd/skills/docx/scripts/office/soffice.py\" --headless --convert-to pdf Diplomski_rad_AutoEQ.docx)",
+      "Bash(where soffice *)",
+      "Read(//c/Program Files/LibreOffice/program/**)",
+      "Bash(find \"C:/Program Files\" \"C:/Program Files \\(x86\\)\" -maxdepth 3 -iname \"soffice*\" 2>/dev/null)",
+      "Bash(python3 -c ' *)",
+      "Bash(pandoc -t markdown Diplomski_rad_AutoEQ.docx -o preview.md)",
+      "Bash(where /R \"C:\\\\Program Files\" WINWORD.EXE)",
+      "Bash(where /R \"C:\\\\Program Files \\(x86\\)\" WINWORD.EXE)",
+      "Bash(strings -n 6 \"C:/Users/stefa/Downloads/diplomski_rad.dot\" | grep -iE \"fakultet|univerzitet|novi sad|katedra|mentor|kandidat|smer|departman|rad br|naslov|sadrzaj|sadržaj|uvod|zakljucak|literatura|prilog\" | sort -u | head -80)",
+      "Bash(py -3 -c \"import pypdf; print\\('pypdf ok'\\)\")",
+      "Bash(py -3 -c \"import pdfplumber; print\\('pdfplumber ok'\\)\")",
+      "Bash(py -3 -m pip install pypdf --quiet)",
+      "Bash(grep -n \"Literatura\\\\|refItem\\\\|Packer.toBuffer\\\\|sections:\\\\|children,$\" \"C:/Users/stefa/Downloads/diplomski_rad/build_thesis.js\")",
+      "Bash(node build_thesis_v2.js)",
+      "Bash(rm -rf web)",
+      "Bash(rm -f auto_eq/.claude/launch.json)",
+      "Bash(py -3 -)",
+      "WebFetch(domain:pittvandewitt.github.io)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:api.github.com)"
+    ]
+  }
+}

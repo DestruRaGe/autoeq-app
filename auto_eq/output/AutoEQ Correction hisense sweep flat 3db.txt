@@ -1,0 +1,12 @@
+# eqMac — Advanced Equalizer (10 bands)
+# AutoEQ Correction hisense sweep flat 3db — enter these gains on the sliders by hand:
+   32 Hz    +3.0 dB
+   64 Hz    -2.5 dB
+  125 Hz    +3.0 dB
+  250 Hz    -0.1 dB
+  500 Hz    -9.0 dB
+   1 kHz    -3.4 dB
+   2 kHz    -3.1 dB
+   4 kHz    +2.6 dB
+   8 kHz   -12.0 dB
+  16 kHz    +3.0 dB

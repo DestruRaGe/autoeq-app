@@ -1,0 +1,12 @@
+# eqMac — Advanced Equalizer (10 bands)
+# Hisense flat -6.5 db — enter these gains on the sliders by hand:
+   32 Hz    +5.9 dB
+   64 Hz    +2.7 dB
+  125 Hz    +0.5 dB
+  250 Hz    -1.5 dB
+  500 Hz    -3.2 dB
+   1 kHz    -2.9 dB
+   2 kHz    -2.7 dB
+   4 kHz    -3.9 dB
+   8 kHz    -3.4 dB
+  16 kHz    +5.4 dB

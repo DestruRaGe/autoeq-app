@@ -1,0 +1,1 @@
+# auto_eq package
